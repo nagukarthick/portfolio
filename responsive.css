@@ -1,0 +1,211 @@
+/* ===============================
+   DESKTOP DEFAULT (NO MEDIA QUERY)
+   =============================== */
+
+/* ===============================
+   <=1200px (Large tablets / small laptops)
+   =============================== */
+@media (max-width: 1200px) {
+  .header {
+    padding: 24px 0;
+    gap: 40px;
+  }
+  h1 {
+    font-size: 24px;
+  }
+  .project {
+    flex: 0 0 40% !important;
+  }
+  .head-right img {
+    width: 90%;
+    height: 100%;
+    border-radius: 20px;
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.075);
+  }
+}
+
+/* ===============================
+   <=1120px (Tablets)
+   =============================== */
+@media (max-width: 1120px) {
+  .head-right img {
+    max-width: 90%;
+  }
+
+  .header {
+    padding: 24px 10px;
+  }
+}
+
+/* ===============================
+   <=991px (Mobile navigation)
+   =============================== */
+@media (max-width: 991px) {
+  .mob-nav {
+    display: block;
+  }
+
+  .main-nav {
+    position: absolute;
+    inset: 0;
+    height: 25vh;
+    width: 200vw;
+    opacity: 0;
+    pointer-events: none;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1f3f5;
+  }
+  .nav-list {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-direction: column;
+    position: absolute;
+    left: 0;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+  .header {
+    display: flex;
+    padding: 24px 4px;
+  }
+  .two {
+    width: 90%;
+    height: 40%;
+    line-height: 1.8;
+    gap: 14px;
+    background-color: white;
+    border-radius: 20px;
+    padding: 20px;
+    font-size: 14px;
+  }
+  .timeline-item {
+    box-shadow: 0 24px 42px rgba(0, 0, 0, 0.075);
+    width: 80%;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .project-link {
+    font-size: 14px;
+  }
+  .head-left {
+    justify-content: center;
+    flex: 0 0 50%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+  .head-right {
+    flex: 0 0 47%;
+  }
+  .nav-open .main-nav {
+    opacity: 1;
+    pointer-events: auto;
+    visibility: visible;
+  }
+
+  .nav-icon[name="close-outline"] {
+    display: none;
+  }
+
+  .nav-open .nav-icon[name="menu-outline"] {
+    display: none;
+  }
+
+  .nav-open .nav-icon[name="close-outline"] {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .head-right img {
+    max-width: 100%;
+  }
+  .project {
+    flex: 0 0 70% !important;
+  }
+
+  .timeline {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .header {
+    display: flex;
+    padding: 24px 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .head-left {
+    justify-content: center;
+    flex: 0 0 70% !important;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+  }
+}
+@media (max-width: 640px) {
+  .project {
+    flex: 0 0 77% !important;
+  }
+  .contact-detail {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+  .about-para {
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 1.3px;
+  }
+  .project-link {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+
+  .git-link {
+    font-size: 12px;
+    padding: 2px 6px;
+  }
+}
+@media (max-width: 500px) {
+  .home {
+    padding: 100px 2px !important;
+  }
+  .project {
+    flex: 0 0 80% !important;
+  }
+  .project-link {
+    font-size: 10px;
+    padding: 6px 10px;
+  }
+
+  .git-link {
+    font-size: 10px;
+    padding: 2px 4px;
+  }
+  .mynavbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+  }
+}
+/* ===============================
+   >=992px (Desktop only)
+   =============================== */
+@media (min-width: 992px) {
+  .mob-nav {
+    display: none;
+  }
+}
